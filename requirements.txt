@@ -1,0 +1,7 @@
+tensorflow
+numpy
+tqdm
+streamlit
+pillow
+scikit-learn
+streamlit
